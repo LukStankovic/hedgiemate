@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.4.0] - 2026-11-24
+
+### Added
+- 2026 Year in Review, available from December 1: distance, your longest drive on the map, records, charging, Superchargers, trips and more
+- Share any Year in Review slide, or a whole-year card made for stories and posts
+
+### Changed
+- HedgieMate takes less iCloud space: the offline cache stays out of device backups, and old trip routes no longer sit in iCloud
+
 ## [2.3.1] - 2026-11-18
 
 ### Fixed
