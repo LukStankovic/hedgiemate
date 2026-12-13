@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.4.1] - 2026-12-13
+
+### Added
+- Estonian language support
+
+### Fixed
+- A crash when a trip was deleted while its details were opening
+- Year in Review shows up on devices set to the Buddhist or Japanese calendar, and its chart month labels are readable in Chinese, Japanese and Korean
+- A charge's cost updates when TeslaMate fills it in after the charge was first opened
+- A purchase waiting for confirmation, such as Ask to Buy, now shows its status instead of silently resetting
+- The TeslaMate settings and charge cost links open your current TeslaMate address after a domain change
+- Smaller fixes
+
 ## [2.4.0] - 2026-11-24
 
 ### Added

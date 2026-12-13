@@ -109,13 +109,14 @@ For detailed setup instructions, visit our [Setup Guide](https://hedgiemate.com/
 
 ## Languages
 
-HedgieMate is available in **23 languages**:
+HedgieMate is available in **24 languages**:
 
 - English
 - Български (Bulgarian)
 - Čeština (Czech)
 - Dansk (Danish)
 - Deutsch (German)
+- Eesti (Estonian)
 - Español (Spanish)
 - Français (French)
 - Italiano (Italian)
